@@ -1,0 +1,22 @@
+Diagnóstico del entorno FincaData Pro
+----------------------------------------------------
+Python detectado: 3.13.5
+Carpeta actual: /mnt/data/fincadata_solved
+OK       data
+OK       src
+OK       outputs
+OK       outputs/reportes
+OK       outputs/respaldos
+OK       outputs/dashboard
+OK       outputs/logs
+OK       tests
+OK       Archivo encontrado: data/produccion_semana.csv
+OK       Archivo encontrado: src/main.py
+OK       Archivo encontrado: src/fincadata/analytics.py
+OK       Archivo encontrado: src/fincadata/dashboard.py
+
+Comandos recomendados:
+python src/main.py
+python src/main.py --data data/produccion_con_errores.csv
+python src/main.py --data data/produccion_reto.csv
+pytest -q

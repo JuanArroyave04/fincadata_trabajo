@@ -1,0 +1,18 @@
+
+Proceso finalizado
+----------------------------------------------------
+Total leche: 162.60 litros
+Promedio leche: 23.23 litros
+Total maíz: 277.00 kilos
+Promedio maíz: 39.57 kilos
+Leche por animal: 1.26 litros/animal
+Días críticos: 1
+Alertas generadas: 4
+Problemas de validación: 0
+Recomendación: La operación es funcional, pero existen alertas puntuales que deben revisarse antes de tomar decisiones productivas.
+Reporte TXT: outputs/reportes/reporte_produccion_2026-05-28_19-25-21.txt
+Resumen JSON: outputs/reportes/resumen_produccion_2026-05-28_19-25-21.json
+Respaldo: outputs/respaldos/respaldo_produccion_semana_2026-05-28_19-25-21.csv
+Dashboard: outputs/dashboard/index.html
+
+Revisa la carpeta outputs para consultar los archivos generados.

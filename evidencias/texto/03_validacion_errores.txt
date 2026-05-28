@@ -1,0 +1,25 @@
+
+Advertencias encontradas durante la validación:
+- Fila 3: tipo de dato inválido: could not convert string to float: 'no_disponible'
+- Fila 4: el maíz no puede ser negativo
+- Fila 5: tipo de dato inválido: time data 'fecha_mala' does not match format '%Y-%m-%d'
+- Fila 6: la leche supera un rango razonable para esta práctica
+- Fila 7: tipo de dato inválido: invalid literal for int() with base 10: 'diecinueve'
+
+Proceso finalizado
+----------------------------------------------------
+Total leche: 43.10 litros
+Promedio leche: 21.55 litros
+Total maíz: 72.00 kilos
+Promedio maíz: 36.00 kilos
+Leche por animal: 1.20 litros/animal
+Días críticos: 1
+Alertas generadas: 3
+Problemas de validación: 5
+Recomendación: La semana requiere seguimiento prioritario. Conviene revisar causas climáticas, alimentación, registros y manejo del cultivo.
+Reporte TXT: outputs/reportes/reporte_produccion_2026-05-28_19-25-23.txt
+Resumen JSON: outputs/reportes/resumen_produccion_2026-05-28_19-25-23.json
+Respaldo: outputs/respaldos/respaldo_produccion_con_errores_2026-05-28_19-25-23.csv
+Dashboard: outputs/dashboard/index.html
+
+Revisa la carpeta outputs para consultar los archivos generados.
